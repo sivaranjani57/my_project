@@ -1,0 +1,9 @@
+Order_ID,Customer_Name,Food_Category,Order_Amount,Order_Time,City
+1001,Arun,Pizza,450,Lunch,Chennai
+1002,Priya,Burger,250,Dinner,Salem
+1003,Kumar,Biryani,500,Dinner,Madurai
+1004,Divya,Pizza,600,Lunch,Chennai
+1005,Ravi,Chinese,350,Evening,Coimbatore
+1006,Meena,Burger,300,Dinner,Salem
+1007,Ajay,Biryani,550,Lunch,Chennai
+1008,Anu,Chinese,400,Evening,Madurai
